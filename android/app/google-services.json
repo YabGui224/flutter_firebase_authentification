@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "1004989448509",
+    "project_id": "fir-flutter-auth-5f4e6",
+    "storage_bucket": "fir-flutter-auth-5f4e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004989448509:android:842e8e0d00401acc6c4554",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase_auth"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1004989448509-rit76rko5kfa1jsftmmhcdtmiodkcst2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.flutter_firebase_auth",
+            "certificate_hash": "58490280b052022922d0875cee32abf99c3264b6"
+          }
+        },
+        {
+          "client_id": "1004989448509-8gu6b1mm30233oumgant71a9h44r1lll.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuTcYAGC6ouBYAJ2_Upx1XedCeVF8THMg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1004989448509-8gu6b1mm30233oumgant71a9h44r1lll.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1004989448509-sji3mo3f6fdg31ks3hdqpsi46o3u2b3m.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.flutterFirebaseAuth"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

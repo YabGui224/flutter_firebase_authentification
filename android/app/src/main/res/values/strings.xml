@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Firebase Flutter - App </string>
+    <string name="facebook_app_id">1181992610473794</string>
+    <string name="fb_login_protocol_scheme">fb1181992610473794</string>
+    <string name="facebook_client_token">33065819c43912280eb51d81a23cd283</string>
+</resources>
